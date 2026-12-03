@@ -1,2 +1,0 @@
-This is not anything valuable.  I'm using it to test VScode to github integration
-Second test
